@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" 
+    content="width=device-width, initial-scale=1.0">
+
+    <title>College Course Page</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef2f7;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #263b70;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .course {
+            background-color: white;
+            width: 250px;
+            padding: 20px;
+            border: 2px solid #d5dced;
+            border-radius: 12px;
+            margin: 10px;
+        }
+
+        .course h2 {
+            color: #3456a1;
+        }
+
+        .course p {
+            line-height: 1.6;
+            color: #444;
+        }
+
+        .course:hover {
+            background-color: #dceaff;
+            border-color: #3456a1;
+        }
+
+        @media (max-width: 600px) {
+            .course {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Our College Courses</h1>
+
+    <div class="container">
+
+        <div class="course">
+            <h2>B.Tech CSE</h2>
+            <p>
+                Computer Science and Engineering teaches
+                programming, computer systems and software
+                development.
+            </p>
+        </div>
+
+        <div class="course">
+            <h2>B.Tech AI & ML</h2>
+            <p>
+                Artificial Intelligence and Machine Learning
+                focuses on smart systems, data and
+                intelligent applications.
+            </p>
+        </div>
+
+        <div class="course">
+            <h2>BCA</h2>
+            <p>
+                Bachelor of Computer Applications teaches
+                computer applications, programming and
+                software skills.
+            </p>
+        </div>
+
+    </div>
+
+</body>
+</html>
